@@ -1,3 +1,5 @@
+![linux-hardening-audit, by Hosam Dyab](docs/banner.webp)
+
 # linux-hardening-audit
 
 [![CI](https://github.com/HosamDyab/linux-hardening-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/linux-hardening-audit/actions/workflows/ci.yml)
@@ -52,6 +54,10 @@ flowchart TD
 ## Limits
 
 The checks are inspired by the CIS Benchmarks but are a small selection, not a certified audit. Firewall rules, missing updates and running services are not covered. Read a fix before applying it: disabling SSH passwords without a working key locks you out.
+
+## Tests
+
+![Test run of linux-hardening-audit, shortened](docs/tests.webp)
 
 ## Development
 
